@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.1"
+  version: "2.0.2"
 
 package:
   name: multipart
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/multipart/multipart-${{ version }}.tar.gz
-  sha256: 5dfea7ce4260e10a9e620369449e7d41c269a94e192db9ea4af1a0059cddd370
+  sha256: 4bf489439b5b97d7e1b4694a0d7b13179657c23c48178be6c5e4cd3c5d12bd4e
 
 build:
   number: 0
